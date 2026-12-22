@@ -10,7 +10,7 @@ How much rainwater can a farm pond store, how much soil do you have to dig out, 
 |---|---|---|
 | Pond capacity | $\pi a H^2 / 2$ | 2,827 m³ (about 2.8 million litres) |
 | Soil dug out | $\pi a\left(\rho_0 H^2/2 + \rho_1 H^3/6\right)$ | 4,665 tonnes |
-| Water in the top metre of soil | $A\,\theta_0\,\lambda\,(1 - e^{-D/\lambda})$ | 4,425 m³ |
+| Water in the top metre of soil | $A\thinspace \theta_0\thinspace \lambda\thinspace (1 - e^{-D/\lambda})$ | 4,425 m³ |
 
 The hand-derived formulas and SciPy's numerical integration agree on all three.
 
@@ -24,11 +24,11 @@ The hand-derived formulas and SciPy's numerical integration agree on all three.
 
 The pond is a round bowl, $z = r^2/a$, so cylindrical coordinates fit it best:
 
-$$V(h) = \int_0^{2\pi}\int_0^{\sqrt{ah}}\int_{r^2/a}^{h} r\,dz\,dr\,d\theta = \frac{\pi a h^2}{2}$$
+$$V(h) = \int_0^{2\pi}\int_0^{\sqrt{ah}}\int_{r^2/a}^{h} r\thinspace dz\thinspace dr\thinspace d\theta = \frac{\pi a h^2}{2}$$
 
 Soil gets denser with depth, so its mass isn't just volume times density. It has to be added up layer by layer:
 
-$$M = \iiint (\rho_0 + \rho_1 s)\,dV$$
+$$M = \iiint (\rho_0 + \rho_1 s)\thinspace dV$$
 
 Differentiating the volume gives the water's surface area, $dV/dh = \pi a h$. That links this model to an equation for how the water level changes over time.
 
